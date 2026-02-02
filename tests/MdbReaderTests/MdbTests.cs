@@ -15,7 +15,6 @@ using MMKiwi.MdbReader.Values;
 using FluentAssertions.Execution;
 using MMKiwi.MdbReader.JsonModel;
 using System.Collections.Immutable;
-using Xunit.Abstractions;
 
 namespace MMKiwi.MdbReader.Tests;
 

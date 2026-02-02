@@ -11,7 +11,6 @@ using System.Data.OleDb;
 using FluentAssertions;
 using FluentAssertions.Execution;
 
-using Xunit.Abstractions;
 
 namespace MMKiwi.MdbReader.WindowsTests;
 

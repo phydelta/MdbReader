@@ -1,0 +1,1527 @@
+{
+  "settings": {
+    "components": {
+      "code": false,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-02-02T17:18:04.3976333Z",
+  "analysisEndTime": "2026-02-02T17:18:07.4937047Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 6,
+      "issues": 7,
+      "incidents": 52,
+      "effort": 52
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 13,
+        "Optional": 1,
+        "Potential": 38,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 9,
+        "Project": 6,
+        "Api": 37
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "src\\JsonModel\\JsonModel.csproj",
+      "startingProject": true,
+      "issues": 3,
+      "storyPoints": 3,
+      "properties": {
+        "appName": "JsonModel",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net8.0",
+          "net7.0",
+          "net6.0",
+          "netstandard2.1"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "numberOfFiles": 4,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 94,
+        "linesOfCode": 94,
+        "totalApiScanned": 1231,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "ae6cecb3-d403-4416-9769-dfaab1111f58",
+          "ruleId": "NuGet.0002",
+          "projectPath": "src\\JsonModel\\JsonModel.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Text.Json, 8.0.3\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.2",
+              "protected": "System.Text.Json, 8.0.3\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.2"
+            },
+            "kind": "File",
+            "path": "src\\JsonModel\\JsonModel.csproj",
+            "snippet": "System.Text.Json, 8.0.3\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.2",
+            "protectedSnippet": "System.Text.Json, 8.0.3\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 10.0.2",
+            "label": "System.Text.Json 8.0.3",
+            "properties": {
+              "PackageId": "System.Text.Json",
+              "PackageVersion": "8.0.3",
+              "PackageNewVersion": "10.0.2",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "106b4b00-3cbf-4f1e-b67e-ebb3f19b7d74",
+          "ruleId": "NuGet.0004",
+          "projectPath": "src\\JsonModel\\JsonModel.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Text.Json, 8.0.3\n\nRecommendation:\n\nSystem.Text.Json, 10.0.2",
+              "protected": "System.Text.Json, 8.0.3\n\nRecommendation:\n\nSystem.Text.Json, 10.0.2"
+            },
+            "kind": "File",
+            "path": "src\\JsonModel\\JsonModel.csproj",
+            "snippet": "System.Text.Json, 8.0.3\n\nRecommendation:\n\nSystem.Text.Json, 10.0.2",
+            "protectedSnippet": "System.Text.Json, 8.0.3\n\nRecommendation:\n\nSystem.Text.Json, 10.0.2",
+            "label": "System.Text.Json 8.0.3",
+            "properties": {
+              "PackageId": "System.Text.Json",
+              "PackageVersion": "8.0.3",
+              "PackageNewVersion": "10.0.2",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "732ad4e4-cd6a-4f6c-8456-5a3b0269d9ca",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\JsonModel\\JsonModel.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0;net7.0;net6.0;netstandard2.1\nRecommended target framework: net8.0;net7.0;net6.0;netstandard2.1;net10.0",
+              "protected": "Current target framework: net8.0;net7.0;net6.0;netstandard2.1\nRecommended target framework: net8.0;net7.0;net6.0;netstandard2.1;net10.0"
+            },
+            "kind": "File",
+            "path": "src\\JsonModel\\JsonModel.csproj",
+            "snippet": "Current target framework: net8.0;net7.0;net6.0;netstandard2.1\nRecommended target framework: net8.0;net7.0;net6.0;netstandard2.1;net10.0",
+            "protectedSnippet": "Current target framework: net8.0;net7.0;net6.0;netstandard2.1\nRecommended target framework: net8.0;net7.0;net6.0;netstandard2.1;net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0;net7.0;net6.0;netstandard2.1",
+              "RecommendedTargetFramework": "net8.0;net7.0;net6.0;netstandard2.1;net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "samples\\MdbCreateJson\\MdbCreateJson.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "MdbCreateJson",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "numberOfFiles": 1,
+        "numberOfCodeFiles": 1,
+        "linesTotal": 102,
+        "linesOfCode": 102,
+        "totalApiScanned": 145,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "03edf165-3ff6-4c8e-bc14-864b44852d98",
+          "ruleId": "Project.0002",
+          "projectPath": "samples\\MdbCreateJson\\MdbCreateJson.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net8.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "samples\\MdbCreateJson\\MdbCreateJson.csproj",
+            "snippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "src\\MdbReader\\MdbReader.csproj",
+      "startingProject": true,
+      "issues": 3,
+      "storyPoints": 6,
+      "properties": {
+        "appName": "MdbReader",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net8.0",
+          "net7.0",
+          "net6.0",
+          "netstandard2.1"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "numberOfFiles": 59,
+        "numberOfCodeFiles": 59,
+        "linesTotal": 6214,
+        "linesOfCode": 6214,
+        "totalApiScanned": 8253,
+        "minLinesOfCodeToChange": 3,
+        "maxLinesOfCodeToChange": 3
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "fbc87ba3-ef74-48ca-8efd-b86c0a642cbf",
+          "ruleId": "NuGet.0002",
+          "projectPath": "src\\MdbReader\\MdbReader.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Collections.Immutable, 8.0.0\n\nRecommendation:\n\nRemove System.Collections.Immutable, and replace with new package System.Collections.Immutable 10.0.2",
+              "protected": "System.Collections.Immutable, 8.0.0\n\nRecommendation:\n\nRemove System.Collections.Immutable, and replace with new package System.Collections.Immutable 10.0.2"
+            },
+            "kind": "File",
+            "path": "src\\MdbReader\\MdbReader.csproj",
+            "snippet": "System.Collections.Immutable, 8.0.0\n\nRecommendation:\n\nRemove System.Collections.Immutable, and replace with new package System.Collections.Immutable 10.0.2",
+            "protectedSnippet": "System.Collections.Immutable, 8.0.0\n\nRecommendation:\n\nRemove System.Collections.Immutable, and replace with new package System.Collections.Immutable 10.0.2",
+            "label": "System.Collections.Immutable 8.0.0",
+            "properties": {
+              "PackageId": "System.Collections.Immutable",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.2",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "f523112b-7c34-43f0-95e8-87cfab056206",
+          "ruleId": "NuGet.0002",
+          "projectPath": "src\\MdbReader\\MdbReader.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Text.Encoding.CodePages, 8.0.0\n\nRecommendation:\n\nRemove System.Text.Encoding.CodePages, and replace with new package System.Text.Encoding.CodePages 10.0.2",
+              "protected": "System.Text.Encoding.CodePages, 8.0.0\n\nRecommendation:\n\nRemove System.Text.Encoding.CodePages, and replace with new package System.Text.Encoding.CodePages 10.0.2"
+            },
+            "kind": "File",
+            "path": "src\\MdbReader\\MdbReader.csproj",
+            "snippet": "System.Text.Encoding.CodePages, 8.0.0\n\nRecommendation:\n\nRemove System.Text.Encoding.CodePages, and replace with new package System.Text.Encoding.CodePages 10.0.2",
+            "protectedSnippet": "System.Text.Encoding.CodePages, 8.0.0\n\nRecommendation:\n\nRemove System.Text.Encoding.CodePages, and replace with new package System.Text.Encoding.CodePages 10.0.2",
+            "label": "System.Text.Encoding.CodePages 8.0.0",
+            "properties": {
+              "PackageId": "System.Text.Encoding.CodePages",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.2",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "2fb769f5-0bdf-4b1d-bf93-c09e8bd90435",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\MdbReader\\MdbReader.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0;net7.0;net6.0;netstandard2.1\nRecommended target framework: net8.0;net7.0;net6.0;netstandard2.1;net10.0",
+              "protected": "Current target framework: net8.0;net7.0;net6.0;netstandard2.1\nRecommended target framework: net8.0;net7.0;net6.0;netstandard2.1;net10.0"
+            },
+            "kind": "File",
+            "path": "src\\MdbReader\\MdbReader.csproj",
+            "snippet": "Current target framework: net8.0;net7.0;net6.0;netstandard2.1\nRecommended target framework: net8.0;net7.0;net6.0;netstandard2.1;net10.0",
+            "protectedSnippet": "Current target framework: net8.0;net7.0;net6.0;netstandard2.1\nRecommended target framework: net8.0;net7.0;net6.0;netstandard2.1;net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0;net7.0;net6.0;netstandard2.1",
+              "RecommendedTargetFramework": "net8.0;net7.0;net6.0;netstandard2.1;net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "3dddb541-4794-4d21-9e99-d35a7535fce0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\MdbReader\\MdbReader.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "MdbTable[] tables = await EnumerateRowsAsync(catalogTable, new HashSet\u003Cstring\u003E()\n            {\n                \u0022Id\u0022,\n                \u0022Name\u0022,\n                 \u0022Type\u0022,\n                 \u0022Flags\u0022\n            }, ct)\n            .Where(r =\u003E r.GetInt16(\u0022Type\u0022) == 1 \u0026\u0026 r.GetInt32(\u0022Flags\u0022) == 0)\n            .Select(CreateMdbTableFromRecord)\n            .ToArrayAsync(cancellationToken: ct).ConfigureAwait(false);",
+              "protected": "T:System.Linq.AsyncEnumerable"
+            },
+            "kind": "File",
+            "path": "src\\MdbReader\\JetReaders\\Jet3Reader.cs",
+            "snippet": "MdbTable[] tables = await EnumerateRowsAsync(catalogTable, new HashSet\u003Cstring\u003E()\n            {\n                \u0022Id\u0022,\n                \u0022Name\u0022,\n                 \u0022Type\u0022,\n                 \u0022Flags\u0022\n            }, ct)\n            .Where(r =\u003E r.GetInt16(\u0022Type\u0022) == 1 \u0026\u0026 r.GetInt32(\u0022Flags\u0022) == 0)\n            .Select(CreateMdbTableFromRecord)\n            .ToArrayAsync(cancellationToken: ct).ConfigureAwait(false);",
+            "protectedSnippet": "T:System.Linq.AsyncEnumerable",
+            "label": "T:System.Linq.AsyncEnumerable",
+            "line": 816,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "caf0d959-501a-4a1e-bd32-855cb7a1fa20",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\MdbReader\\MdbReader.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "MdbTable[] tables = await EnumerateRowsAsync(catalogTable, new HashSet\u003Cstring\u003E()\n            {\n                \u0022Id\u0022,\n                \u0022Name\u0022,\n                 \u0022Type\u0022,\n                 \u0022Flags\u0022\n            }, ct)\n            .Where(r =\u003E r.GetInt16(\u0022Type\u0022) == 1 \u0026\u0026 r.GetInt32(\u0022Flags\u0022) == 0)\n            .Select(CreateMdbTableFromRecord)\n            .ToArrayAsync(cancellationToken: ct).ConfigureAwait(false);",
+              "protected": "T:System.Linq.AsyncEnumerable"
+            },
+            "kind": "File",
+            "path": "src\\MdbReader\\JetReaders\\Jet3Reader.cs",
+            "snippet": "MdbTable[] tables = await EnumerateRowsAsync(catalogTable, new HashSet\u003Cstring\u003E()\n            {\n                \u0022Id\u0022,\n                \u0022Name\u0022,\n                 \u0022Type\u0022,\n                 \u0022Flags\u0022\n            }, ct)\n            .Where(r =\u003E r.GetInt16(\u0022Type\u0022) == 1 \u0026\u0026 r.GetInt32(\u0022Flags\u0022) == 0)\n            .Select(CreateMdbTableFromRecord)\n            .ToArrayAsync(cancellationToken: ct).ConfigureAwait(false);",
+            "protectedSnippet": "T:System.Linq.AsyncEnumerable",
+            "label": "T:System.Linq.AsyncEnumerable",
+            "line": 816,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "53a6b283-4609-4308-8841-bd399b22c51f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "src\\MdbReader\\MdbReader.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "MdbTable[] tables = await EnumerateRowsAsync(catalogTable, new HashSet\u003Cstring\u003E()\n            {\n                \u0022Id\u0022,\n                \u0022Name\u0022,\n                 \u0022Type\u0022,\n                 \u0022Flags\u0022\n            }, ct)\n            .Where(r =\u003E r.GetInt16(\u0022Type\u0022) == 1 \u0026\u0026 r.GetInt32(\u0022Flags\u0022) == 0)\n            .Select(CreateMdbTableFromRecord)\n            .ToArrayAsync(cancellationToken: ct).ConfigureAwait(false);",
+              "protected": "T:System.Linq.AsyncEnumerable"
+            },
+            "kind": "File",
+            "path": "src\\MdbReader\\JetReaders\\Jet3Reader.cs",
+            "snippet": "MdbTable[] tables = await EnumerateRowsAsync(catalogTable, new HashSet\u003Cstring\u003E()\n            {\n                \u0022Id\u0022,\n                \u0022Name\u0022,\n                 \u0022Type\u0022,\n                 \u0022Flags\u0022\n            }, ct)\n            .Where(r =\u003E r.GetInt16(\u0022Type\u0022) == 1 \u0026\u0026 r.GetInt32(\u0022Flags\u0022) == 0)\n            .Select(CreateMdbTableFromRecord)\n            .ToArrayAsync(cancellationToken: ct).ConfigureAwait(false);",
+            "protectedSnippet": "T:System.Linq.AsyncEnumerable",
+            "label": "T:System.Linq.AsyncEnumerable",
+            "line": 816,
+            "column": 8
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "tests\\MdbReaderTests\\MdbReaderTests.csproj",
+      "startingProject": true,
+      "issues": 5,
+      "storyPoints": 6,
+      "properties": {
+        "appName": "MdbReaderTests",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net8.0",
+          "net6.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "numberOfFiles": 7,
+        "numberOfCodeFiles": 5,
+        "linesTotal": 2286,
+        "linesOfCode": 501,
+        "totalApiScanned": 867,
+        "minLinesOfCodeToChange": 4,
+        "maxLinesOfCodeToChange": 4
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "2dd489eb-d1cc-4e6c-a2a9-fbb64d16e137",
+          "ruleId": "NuGet.0003",
+          "projectPath": "tests\\MdbReaderTests\\MdbReaderTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "tests\\MdbReaderTests\\MdbReaderTests.csproj",
+            "snippet": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Threading.Tasks.Parallel 4.3.*",
+            "properties": {
+              "PackageId": "System.Threading.Tasks.Parallel",
+              "PackageVersion": "4.3.*",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "7111fc99-1b54-4078-9e65-095c1c8a0db9",
+          "ruleId": "Project.0002",
+          "projectPath": "tests\\MdbReaderTests\\MdbReaderTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0;net6.0\nRecommended target framework: net8.0;net6.0;net10.0",
+              "protected": "Current target framework: net8.0;net6.0\nRecommended target framework: net8.0;net6.0;net10.0"
+            },
+            "kind": "File",
+            "path": "tests\\MdbReaderTests\\MdbReaderTests.csproj",
+            "snippet": "Current target framework: net8.0;net6.0\nRecommended target framework: net8.0;net6.0;net10.0",
+            "protectedSnippet": "Current target framework: net8.0;net6.0\nRecommended target framework: net8.0;net6.0;net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0;net6.0",
+              "RecommendedTargetFramework": "net8.0;net6.0;net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "4a48cc9d-a653-4bf7-832e-2b3b9ccecd0c",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: System.Text.Json metadata reader now unescapes metadata property names ",
+          "projectPath": "tests\\MdbReaderTests\\MdbReaderTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return JsonSerializer.Deserialize(jsonFile, typeof(MdbJsonDatabase), options) as MdbJsonDatabase;",
+              "protected": "M:System.Text.Json.JsonSerializer.Deserialize(System.IO.Stream,System.Type,System.Text.Json.JsonSerializerOptions)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbReaderTests\\MdbTests.cs",
+            "snippet": "return JsonSerializer.Deserialize(jsonFile, typeof(MdbJsonDatabase), options) as MdbJsonDatabase;",
+            "protectedSnippet": "M:System.Text.Json.JsonSerializer.Deserialize(System.IO.Stream,System.Type,System.Text.Json.JsonSerializerOptions)",
+            "label": "M:System.Text.Json.JsonSerializer.Deserialize(System.IO.Stream,System.Type,System.Text.Json.JsonSerializerOptions)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/serialization/9.0/json-metadata-reader.md",
+                "isCustom": false
+              }
+            ],
+            "line": 366,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "fb7ae516-c07a-4c2e-ab06-f5e4127a3fa0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "tests\\MdbReaderTests\\MdbReaderTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var rows = await table.Rows.ToListAsync(ct);",
+              "protected": "T:System.Linq.AsyncEnumerable"
+            },
+            "kind": "File",
+            "path": "tests\\MdbReaderTests\\MdbTests.cs",
+            "snippet": "var rows = await table.Rows.ToListAsync(ct);",
+            "protectedSnippet": "T:System.Linq.AsyncEnumerable",
+            "label": "T:System.Linq.AsyncEnumerable",
+            "line": 229,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "89cb2d68-d39d-410d-a615-85dc43e03144",
+          "ruleId": "Api.0002",
+          "description": "Breaking change: New TimeSpan.From*() overloads that take integers ",
+          "projectPath": "tests\\MdbReaderTests\\MdbReaderTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "handle.CreationDate.Should().BeCloseTo(jsonDatabase.CreateDate, TimeSpan.FromSeconds(.5));",
+              "protected": "M:System.TimeSpan.FromSeconds(System.Double)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbReaderTests\\MdbTests.cs",
+            "snippet": "handle.CreationDate.Should().BeCloseTo(jsonDatabase.CreateDate, TimeSpan.FromSeconds(.5));",
+            "protectedSnippet": "M:System.TimeSpan.FromSeconds(System.Double)",
+            "label": "M:System.TimeSpan.FromSeconds(System.Double)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/core-libraries/9.0/timespan-from-overloads.md",
+                "isCustom": false
+              }
+            ],
+            "line": 71,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "aac50ce3-bb6a-4d47-8a1e-c52bc46b685a",
+          "ruleId": "Api.0002",
+          "description": "Breaking change: New TimeSpan.From*() overloads that take integers ",
+          "projectPath": "tests\\MdbReaderTests\\MdbReaderTests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "handle.CreationDate.Should().BeCloseTo(jsonDatabase.CreateDate, TimeSpan.FromSeconds(.5));",
+              "protected": "M:System.TimeSpan.FromSeconds(System.Double)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbReaderTests\\MdbTests.cs",
+            "snippet": "handle.CreationDate.Should().BeCloseTo(jsonDatabase.CreateDate, TimeSpan.FromSeconds(.5));",
+            "protectedSnippet": "M:System.TimeSpan.FromSeconds(System.Double)",
+            "label": "M:System.TimeSpan.FromSeconds(System.Double)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/core-libraries/9.0/timespan-from-overloads.md",
+                "isCustom": false
+              }
+            ],
+            "line": 48,
+            "column": 12
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+      "startingProject": true,
+      "issues": 4,
+      "storyPoints": 18,
+      "properties": {
+        "appName": "WindowsTests_x64",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net8.0-windows"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "numberOfFiles": 5,
+        "numberOfCodeFiles": 3,
+        "linesTotal": 1940,
+        "linesOfCode": 155,
+        "totalApiScanned": 439,
+        "minLinesOfCodeToChange": 15,
+        "maxLinesOfCodeToChange": 15
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "81ff948f-fc5b-4991-8fe3-d76fc448fb2b",
+          "ruleId": "NuGet.0002",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Data.OleDb, 8.0.0\n\nRecommendation:\n\nRemove System.Data.OleDb, and replace with new package System.Data.OleDb 10.0.2",
+              "protected": "System.Data.OleDb, 8.0.0\n\nRecommendation:\n\nRemove System.Data.OleDb, and replace with new package System.Data.OleDb 10.0.2"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+            "snippet": "System.Data.OleDb, 8.0.0\n\nRecommendation:\n\nRemove System.Data.OleDb, and replace with new package System.Data.OleDb 10.0.2",
+            "protectedSnippet": "System.Data.OleDb, 8.0.0\n\nRecommendation:\n\nRemove System.Data.OleDb, and replace with new package System.Data.OleDb 10.0.2",
+            "label": "System.Data.OleDb 8.0.0",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.2",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "2357abc6-574d-4875-bf3a-63e83298659c",
+          "ruleId": "NuGet.0003",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+            "snippet": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Threading.Tasks.Parallel 4.3.*",
+            "properties": {
+              "PackageId": "System.Threading.Tasks.Parallel",
+              "PackageVersion": "4.3.*",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "0c14be0c-1fc1-476f-af8d-5a421f07adfd",
+          "ruleId": "Project.0002",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0-windows\nRecommended target framework: net10.0--windows",
+              "protected": "Current target framework: net8.0-windows\nRecommended target framework: net10.0--windows"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+            "snippet": "Current target framework: net8.0-windows\nRecommended target framework: net10.0--windows",
+            "protectedSnippet": "Current target framework: net8.0-windows\nRecommended target framework: net10.0--windows",
+            "properties": {
+              "CurrentTargetFramework": "net8.0-windows",
+              "RecommendedTargetFramework": "net10.0--windows"
+            }
+          }
+        },
+        {
+          "incidentId": "8bcb63f5-3692-4310-afbd-97edab6b068d",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+              "protected": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+            "protectedSnippet": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "label": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 92,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "baf3b10b-db88-4a7e-9f74-830d710a2916",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+              "protected": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+            "protectedSnippet": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "label": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 88,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "dc0fc521-c4bd-4bf6-9f07-427505998992",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "int index = reader.GetOrdinal(field.Name);",
+              "protected": "M:System.Data.OleDb.OleDbDataReader.GetOrdinal(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "int index = reader.GetOrdinal(field.Name);",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbDataReader.GetOrdinal(System.String)",
+            "label": "M:System.Data.OleDb.OleDbDataReader.GetOrdinal(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 79,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "d00b29ed-c14b-42bf-a369-51114ddbfbec",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+              "protected": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+            "protectedSnippet": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "label": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 74,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "d9cf417b-105f-47aa-a432-416f5110e5e2",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (reader[field.Name] is DBNull)\n                    {\n                        mdbRow.IsNull(field.Name).Should().BeTrue();\n                    }\n                    else if (field.Type == MdbColumnType.Memo)\n                    {\n                        mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.OLE)\n                    {\n                        byte[] mdbLibVal = mdbRow.GetBytes(field.Name);\n                        int index = reader.GetOrdinal(field.Name);\n                        using Stream oleStream = reader.GetStream(index);\n                        mdbLibVal.LongLength.Should().Be(oleStream.Length);\n                        byte[] oleVal = new byte[mdbLibVal.Length];\n                        oleStream.ReadExactly(oleVal.AsSpan());\n                        mdbLibVal.Should().BeEquivalentTo(oleVal, $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.Binary)\n                    {\n                        mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else\n                    {\n                        mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }",
+              "protected": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "if (reader[field.Name] is DBNull)\n                    {\n                        mdbRow.IsNull(field.Name).Should().BeTrue();\n                    }\n                    else if (field.Type == MdbColumnType.Memo)\n                    {\n                        mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.OLE)\n                    {\n                        byte[] mdbLibVal = mdbRow.GetBytes(field.Name);\n                        int index = reader.GetOrdinal(field.Name);\n                        using Stream oleStream = reader.GetStream(index);\n                        mdbLibVal.LongLength.Should().Be(oleStream.Length);\n                        byte[] oleVal = new byte[mdbLibVal.Length];\n                        oleStream.ReadExactly(oleVal.AsSpan());\n                        mdbLibVal.Should().BeEquivalentTo(oleVal, $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.Binary)\n                    {\n                        mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else\n                    {\n                        mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }",
+            "protectedSnippet": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "label": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 68,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "a5a399a3-bf46-4b84-aee0-554dc78ddfc8",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "reader.GetValues(row);",
+              "protected": "M:System.Data.OleDb.OleDbDataReader.GetValues(System.Object[])"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "reader.GetValues(row);",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbDataReader.GetValues(System.Object[])",
+            "label": "M:System.Data.OleDb.OleDbDataReader.GetValues(System.Object[])",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 61,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "2af6fdad-4f1a-4d05-b55a-621c52c104eb",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "object[] row = new object[reader.FieldCount];",
+              "protected": "P:System.Data.OleDb.OleDbDataReader.FieldCount"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "object[] row = new object[reader.FieldCount];",
+            "protectedSnippet": "P:System.Data.OleDb.OleDbDataReader.FieldCount",
+            "label": "P:System.Data.OleDb.OleDbDataReader.FieldCount",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 60,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "8d5d3148-d40c-4578-8179-3b6602651b7b",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "while (reader.Read())\n            {\n                mdbEnum.MoveNext().Should().BeTrue(\u0022number of rows should be identical\u0022);\n\n                object[] row = new object[reader.FieldCount];\n                reader.GetValues(row);\n\n                MdbDataRow mdbRow = mdbEnum.Current;\n\n                foreach (var field in mdbTable.Columns)\n                {\n\n                    if (reader[field.Name] is DBNull)\n                    {\n                        mdbRow.IsNull(field.Name).Should().BeTrue();\n                    }\n                    else if (field.Type == MdbColumnType.Memo)\n                    {\n                        mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.OLE)\n                    {\n                        byte[] mdbLibVal = mdbRow.GetBytes(field.Name);\n                        int index = reader.GetOrdinal(field.Name);\n                        using Stream oleStream = reader.GetStream(index);\n                        mdbLibVal.LongLength.Should().Be(oleStream.Length);\n                        byte[] oleVal = new byte[mdbLibVal.Length];\n                        oleStream.ReadExactly(oleVal.AsSpan());\n                        mdbLibVal.Should().BeEquivalentTo(oleVal, $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.Binary)\n                    {\n                        mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else\n                    {\n                        mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                }\n            }",
+              "protected": "M:System.Data.OleDb.OleDbDataReader.Read"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "while (reader.Read())\n            {\n                mdbEnum.MoveNext().Should().BeTrue(\u0022number of rows should be identical\u0022);\n\n                object[] row = new object[reader.FieldCount];\n                reader.GetValues(row);\n\n                MdbDataRow mdbRow = mdbEnum.Current;\n\n                foreach (var field in mdbTable.Columns)\n                {\n\n                    if (reader[field.Name] is DBNull)\n                    {\n                        mdbRow.IsNull(field.Name).Should().BeTrue();\n                    }\n                    else if (field.Type == MdbColumnType.Memo)\n                    {\n                        mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.OLE)\n                    {\n                        byte[] mdbLibVal = mdbRow.GetBytes(field.Name);\n                        int index = reader.GetOrdinal(field.Name);\n                        using Stream oleStream = reader.GetStream(index);\n                        mdbLibVal.LongLength.Should().Be(oleStream.Length);\n                        byte[] oleVal = new byte[mdbLibVal.Length];\n                        oleStream.ReadExactly(oleVal.AsSpan());\n                        mdbLibVal.Should().BeEquivalentTo(oleVal, $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.Binary)\n                    {\n                        mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else\n                    {\n                        mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                }\n            }",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbDataReader.Read",
+            "label": "M:System.Data.OleDb.OleDbDataReader.Read",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 56,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "ec0580a7-e216-4952-a10f-145e5fcdf743",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using OleDbDataReader reader = command.ExecuteReader();",
+              "protected": "T:System.Data.OleDb.OleDbDataReader"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "using OleDbDataReader reader = command.ExecuteReader();",
+            "protectedSnippet": "T:System.Data.OleDb.OleDbDataReader",
+            "label": "T:System.Data.OleDb.OleDbDataReader",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 44,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "ef48b7e7-c094-43cb-9f35-8327515a139d",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using OleDbDataReader reader = command.ExecuteReader();",
+              "protected": "M:System.Data.OleDb.OleDbCommand.ExecuteReader"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "using OleDbDataReader reader = command.ExecuteReader();",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbCommand.ExecuteReader",
+            "label": "M:System.Data.OleDb.OleDbCommand.ExecuteReader",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 44,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "91ff1d54-4970-41eb-aa15-286e4cb43efb",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "OleDbCommand command = new($\u0022SELECT * FROM [{tableName}] {(primaryKeys.Any() ? $\u0022ORDER BY [{string.Join(\u0022], [\u0022, primaryKeys)}]\u0022 : \u0022\u0022)}\u0022, connection);",
+              "protected": "T:System.Data.OleDb.OleDbCommand"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "OleDbCommand command = new($\u0022SELECT * FROM [{tableName}] {(primaryKeys.Any() ? $\u0022ORDER BY [{string.Join(\u0022], [\u0022, primaryKeys)}]\u0022 : \u0022\u0022)}\u0022, connection);",
+            "protectedSnippet": "T:System.Data.OleDb.OleDbCommand",
+            "label": "T:System.Data.OleDb.OleDbCommand",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 43,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "54b15f5f-8af6-43cf-8349-06c44090ead6",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "OleDbCommand command = new($\u0022SELECT * FROM [{tableName}] {(primaryKeys.Any() ? $\u0022ORDER BY [{string.Join(\u0022], [\u0022, primaryKeys)}]\u0022 : \u0022\u0022)}\u0022, connection);",
+              "protected": "M:System.Data.OleDb.OleDbCommand.#ctor(System.String,System.Data.OleDb.OleDbConnection)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "OleDbCommand command = new($\u0022SELECT * FROM [{tableName}] {(primaryKeys.Any() ? $\u0022ORDER BY [{string.Join(\u0022], [\u0022, primaryKeys)}]\u0022 : \u0022\u0022)}\u0022, connection);",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbCommand.#ctor(System.String,System.Data.OleDb.OleDbConnection)",
+            "label": "M:System.Data.OleDb.OleDbCommand.#ctor(System.String,System.Data.OleDb.OleDbConnection)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 43,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "e711ce3c-1dc6-4a52-ac80-0c356c495136",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "connection.Open();",
+              "protected": "M:System.Data.OleDb.OleDbConnection.Open"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "connection.Open();",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbConnection.Open",
+            "label": "M:System.Data.OleDb.OleDbConnection.Open",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 39,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "dcb9cd24-430d-4a82-bea0-444b4ffca3a7",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using OleDbConnection connection = new($\u0022Provider={(handle.JetVersion == JetVersion.Jet3 ? \u0022Microsoft.Jet.OLEDB.4.0\u0022 : \u0022Microsoft.ACE.OLEDB.16.0\u0022)};Data Source={mdbPath}\u0022);",
+              "protected": "T:System.Data.OleDb.OleDbConnection"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "using OleDbConnection connection = new($\u0022Provider={(handle.JetVersion == JetVersion.Jet3 ? \u0022Microsoft.Jet.OLEDB.4.0\u0022 : \u0022Microsoft.ACE.OLEDB.16.0\u0022)};Data Source={mdbPath}\u0022);",
+            "protectedSnippet": "T:System.Data.OleDb.OleDbConnection",
+            "label": "T:System.Data.OleDb.OleDbConnection",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 38,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "6f9c78a2-d7f4-4f12-bdbb-04d18b080d20",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x64\\WindowsTests_x64.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using OleDbConnection connection = new($\u0022Provider={(handle.JetVersion == JetVersion.Jet3 ? \u0022Microsoft.Jet.OLEDB.4.0\u0022 : \u0022Microsoft.ACE.OLEDB.16.0\u0022)};Data Source={mdbPath}\u0022);",
+              "protected": "M:System.Data.OleDb.OleDbConnection.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "using OleDbConnection connection = new($\u0022Provider={(handle.JetVersion == JetVersion.Jet3 ? \u0022Microsoft.Jet.OLEDB.4.0\u0022 : \u0022Microsoft.ACE.OLEDB.16.0\u0022)};Data Source={mdbPath}\u0022);",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbConnection.#ctor(System.String)",
+            "label": "M:System.Data.OleDb.OleDbConnection.#ctor(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 38,
+            "column": 12
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+      "startingProject": true,
+      "issues": 4,
+      "storyPoints": 18,
+      "properties": {
+        "appName": "WindowsTests_x86",
+        "projectKind": "DotNetCoreApp",
+        "frameworks": [
+          "net8.0-windows"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "numberOfFiles": 5,
+        "numberOfCodeFiles": 3,
+        "linesTotal": 1490,
+        "linesOfCode": 155,
+        "totalApiScanned": 439,
+        "minLinesOfCodeToChange": 15,
+        "maxLinesOfCodeToChange": 15
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "f890a1e6-e020-4383-a963-eca3c3dbd551",
+          "ruleId": "NuGet.0002",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Data.OleDb, 8.0.0\n\nRecommendation:\n\nRemove System.Data.OleDb, and replace with new package System.Data.OleDb 10.0.2",
+              "protected": "System.Data.OleDb, 8.0.0\n\nRecommendation:\n\nRemove System.Data.OleDb, and replace with new package System.Data.OleDb 10.0.2"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+            "snippet": "System.Data.OleDb, 8.0.0\n\nRecommendation:\n\nRemove System.Data.OleDb, and replace with new package System.Data.OleDb 10.0.2",
+            "protectedSnippet": "System.Data.OleDb, 8.0.0\n\nRecommendation:\n\nRemove System.Data.OleDb, and replace with new package System.Data.OleDb 10.0.2",
+            "label": "System.Data.OleDb 8.0.0",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "10.0.2",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "5270143f-1936-4014-900b-6d183a8f5502",
+          "ruleId": "NuGet.0003",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+            "snippet": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Threading.Tasks.Parallel, 4.3.*\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Threading.Tasks.Parallel 4.3.*",
+            "properties": {
+              "PackageId": "System.Threading.Tasks.Parallel",
+              "PackageVersion": "4.3.*",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "03565260-f4ec-4481-a57f-07167dbde039",
+          "ruleId": "Project.0002",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0-windows\nRecommended target framework: net10.0--windows",
+              "protected": "Current target framework: net8.0-windows\nRecommended target framework: net10.0--windows"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+            "snippet": "Current target framework: net8.0-windows\nRecommended target framework: net10.0--windows",
+            "protectedSnippet": "Current target framework: net8.0-windows\nRecommended target framework: net10.0--windows",
+            "properties": {
+              "CurrentTargetFramework": "net8.0-windows",
+              "RecommendedTargetFramework": "net10.0--windows"
+            }
+          }
+        },
+        {
+          "incidentId": "ab627f1a-4e6f-486c-9668-8bbadf148c21",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+              "protected": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+            "protectedSnippet": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "label": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 92,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "f5fabe77-c57b-4169-b52d-fe2ea1795155",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+              "protected": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+            "protectedSnippet": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "label": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 88,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "b75fd3e6-ecb3-48d7-ad5f-caaa0e698646",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "int index = reader.GetOrdinal(field.Name);",
+              "protected": "M:System.Data.OleDb.OleDbDataReader.GetOrdinal(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "int index = reader.GetOrdinal(field.Name);",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbDataReader.GetOrdinal(System.String)",
+            "label": "M:System.Data.OleDb.OleDbDataReader.GetOrdinal(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 79,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "2adf4425-de4c-4d4f-9091-fa77cd1b2253",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+              "protected": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);",
+            "protectedSnippet": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "label": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 74,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "fb064bbb-fd89-4f65-9f0c-a45d6e7668a0",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (reader[field.Name] is DBNull)\n                    {\n                        mdbRow.IsNull(field.Name).Should().BeTrue();\n                    }\n                    else if (field.Type == MdbColumnType.Memo)\n                    {\n                        mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.OLE)\n                    {\n                        byte[] mdbLibVal = mdbRow.GetBytes(field.Name);\n                        int index = reader.GetOrdinal(field.Name);\n                        using Stream oleStream = reader.GetStream(index);\n                        mdbLibVal.LongLength.Should().Be(oleStream.Length);\n                        byte[] oleVal = new byte[mdbLibVal.Length];\n                        oleStream.ReadExactly(oleVal.AsSpan());\n                        mdbLibVal.Should().BeEquivalentTo(oleVal, $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.Binary)\n                    {\n                        mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else\n                    {\n                        mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }",
+              "protected": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "if (reader[field.Name] is DBNull)\n                    {\n                        mdbRow.IsNull(field.Name).Should().BeTrue();\n                    }\n                    else if (field.Type == MdbColumnType.Memo)\n                    {\n                        mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.OLE)\n                    {\n                        byte[] mdbLibVal = mdbRow.GetBytes(field.Name);\n                        int index = reader.GetOrdinal(field.Name);\n                        using Stream oleStream = reader.GetStream(index);\n                        mdbLibVal.LongLength.Should().Be(oleStream.Length);\n                        byte[] oleVal = new byte[mdbLibVal.Length];\n                        oleStream.ReadExactly(oleVal.AsSpan());\n                        mdbLibVal.Should().BeEquivalentTo(oleVal, $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.Binary)\n                    {\n                        mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else\n                    {\n                        mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }",
+            "protectedSnippet": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "label": "P:System.Data.OleDb.OleDbDataReader.Item(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 68,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "e81a12c6-1f59-4268-af0d-6484cc06d672",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "reader.GetValues(row);",
+              "protected": "M:System.Data.OleDb.OleDbDataReader.GetValues(System.Object[])"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "reader.GetValues(row);",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbDataReader.GetValues(System.Object[])",
+            "label": "M:System.Data.OleDb.OleDbDataReader.GetValues(System.Object[])",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 61,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "e47344e7-7847-410d-9c1d-90714674a326",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "object[] row = new object[reader.FieldCount];",
+              "protected": "P:System.Data.OleDb.OleDbDataReader.FieldCount"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "object[] row = new object[reader.FieldCount];",
+            "protectedSnippet": "P:System.Data.OleDb.OleDbDataReader.FieldCount",
+            "label": "P:System.Data.OleDb.OleDbDataReader.FieldCount",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 60,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "64bd30d8-8a38-4ba1-a2a5-fa4becab48dc",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "while (reader.Read())\n            {\n                mdbEnum.MoveNext().Should().BeTrue(\u0022number of rows should be identical\u0022);\n\n                object[] row = new object[reader.FieldCount];\n                reader.GetValues(row);\n\n                MdbDataRow mdbRow = mdbEnum.Current;\n\n                foreach (var field in mdbTable.Columns)\n                {\n\n                    if (reader[field.Name] is DBNull)\n                    {\n                        mdbRow.IsNull(field.Name).Should().BeTrue();\n                    }\n                    else if (field.Type == MdbColumnType.Memo)\n                    {\n                        mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.OLE)\n                    {\n                        byte[] mdbLibVal = mdbRow.GetBytes(field.Name);\n                        int index = reader.GetOrdinal(field.Name);\n                        using Stream oleStream = reader.GetStream(index);\n                        mdbLibVal.LongLength.Should().Be(oleStream.Length);\n                        byte[] oleVal = new byte[mdbLibVal.Length];\n                        oleStream.ReadExactly(oleVal.AsSpan());\n                        mdbLibVal.Should().BeEquivalentTo(oleVal, $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.Binary)\n                    {\n                        mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else\n                    {\n                        mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                }\n            }",
+              "protected": "M:System.Data.OleDb.OleDbDataReader.Read"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "while (reader.Read())\n            {\n                mdbEnum.MoveNext().Should().BeTrue(\u0022number of rows should be identical\u0022);\n\n                object[] row = new object[reader.FieldCount];\n                reader.GetValues(row);\n\n                MdbDataRow mdbRow = mdbEnum.Current;\n\n                foreach (var field in mdbTable.Columns)\n                {\n\n                    if (reader[field.Name] is DBNull)\n                    {\n                        mdbRow.IsNull(field.Name).Should().BeTrue();\n                    }\n                    else if (field.Type == MdbColumnType.Memo)\n                    {\n                        mdbRow.GetString(field.Name).Should().Be((string)reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.OLE)\n                    {\n                        byte[] mdbLibVal = mdbRow.GetBytes(field.Name);\n                        int index = reader.GetOrdinal(field.Name);\n                        using Stream oleStream = reader.GetStream(index);\n                        mdbLibVal.LongLength.Should().Be(oleStream.Length);\n                        byte[] oleVal = new byte[mdbLibVal.Length];\n                        oleStream.ReadExactly(oleVal.AsSpan());\n                        mdbLibVal.Should().BeEquivalentTo(oleVal, $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else if (field.Type == MdbColumnType.Binary)\n                    {\n                        mdbRow.GetBytes(field.Name).Should().BeEquivalentTo((byte[])reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                    else\n                    {\n                        mdbRow.GetValue(field.Name).Should().Be(reader[field.Name], $\u0022{field.Name} should be identical\u0022);\n                    }\n                }\n            }",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbDataReader.Read",
+            "label": "M:System.Data.OleDb.OleDbDataReader.Read",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 56,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "97ceb5cf-a0e4-4fe0-a28b-b85cd43d0087",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using OleDbDataReader reader = command.ExecuteReader();",
+              "protected": "T:System.Data.OleDb.OleDbDataReader"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "using OleDbDataReader reader = command.ExecuteReader();",
+            "protectedSnippet": "T:System.Data.OleDb.OleDbDataReader",
+            "label": "T:System.Data.OleDb.OleDbDataReader",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 44,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "4ef39a9a-42ee-4996-98f3-28169689600e",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using OleDbDataReader reader = command.ExecuteReader();",
+              "protected": "M:System.Data.OleDb.OleDbCommand.ExecuteReader"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "using OleDbDataReader reader = command.ExecuteReader();",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbCommand.ExecuteReader",
+            "label": "M:System.Data.OleDb.OleDbCommand.ExecuteReader",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 44,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "511500f7-c1c9-41af-9171-83896f7cbfea",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "OleDbCommand command = new($\u0022SELECT * FROM [{tableName}] {(primaryKeys.Any() ? $\u0022ORDER BY [{string.Join(\u0022], [\u0022, primaryKeys)}]\u0022 : \u0022\u0022)}\u0022, connection);",
+              "protected": "T:System.Data.OleDb.OleDbCommand"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "OleDbCommand command = new($\u0022SELECT * FROM [{tableName}] {(primaryKeys.Any() ? $\u0022ORDER BY [{string.Join(\u0022], [\u0022, primaryKeys)}]\u0022 : \u0022\u0022)}\u0022, connection);",
+            "protectedSnippet": "T:System.Data.OleDb.OleDbCommand",
+            "label": "T:System.Data.OleDb.OleDbCommand",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 43,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "fe23d99d-3369-4931-9c09-2431da376a95",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "OleDbCommand command = new($\u0022SELECT * FROM [{tableName}] {(primaryKeys.Any() ? $\u0022ORDER BY [{string.Join(\u0022], [\u0022, primaryKeys)}]\u0022 : \u0022\u0022)}\u0022, connection);",
+              "protected": "M:System.Data.OleDb.OleDbCommand.#ctor(System.String,System.Data.OleDb.OleDbConnection)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "OleDbCommand command = new($\u0022SELECT * FROM [{tableName}] {(primaryKeys.Any() ? $\u0022ORDER BY [{string.Join(\u0022], [\u0022, primaryKeys)}]\u0022 : \u0022\u0022)}\u0022, connection);",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbCommand.#ctor(System.String,System.Data.OleDb.OleDbConnection)",
+            "label": "M:System.Data.OleDb.OleDbCommand.#ctor(System.String,System.Data.OleDb.OleDbConnection)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 43,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "560c56d0-8ff3-47b6-a983-963d2ca476eb",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "connection.Open();",
+              "protected": "M:System.Data.OleDb.OleDbConnection.Open"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "connection.Open();",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbConnection.Open",
+            "label": "M:System.Data.OleDb.OleDbConnection.Open",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 39,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f4112c1b-5bf9-48c2-a082-aff749ac9996",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using OleDbConnection connection = new($\u0022Provider={(handle.JetVersion == JetVersion.Jet3 ? \u0022Microsoft.Jet.OLEDB.4.0\u0022 : \u0022Microsoft.ACE.OLEDB.16.0\u0022)};Data Source={mdbPath}\u0022);",
+              "protected": "T:System.Data.OleDb.OleDbConnection"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "using OleDbConnection connection = new($\u0022Provider={(handle.JetVersion == JetVersion.Jet3 ? \u0022Microsoft.Jet.OLEDB.4.0\u0022 : \u0022Microsoft.ACE.OLEDB.16.0\u0022)};Data Source={mdbPath}\u0022);",
+            "protectedSnippet": "T:System.Data.OleDb.OleDbConnection",
+            "label": "T:System.Data.OleDb.OleDbConnection",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 38,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "78fbe567-28e0-45be-9f0a-191fcc1fadc5",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Data.OleDb, 9.0.0-preview.6.24302.3. Add package reference to System.Data.OleDb, 9.0.0-preview.6.24302.3",
+          "projectPath": "tests\\MdbWindowsTests\\tests_x86\\WindowsTests_x86.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using OleDbConnection connection = new($\u0022Provider={(handle.JetVersion == JetVersion.Jet3 ? \u0022Microsoft.Jet.OLEDB.4.0\u0022 : \u0022Microsoft.ACE.OLEDB.16.0\u0022)};Data Source={mdbPath}\u0022);",
+              "protected": "M:System.Data.OleDb.OleDbConnection.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "tests\\MdbWindowsTests\\MdbWindowsTests.cs",
+            "snippet": "using OleDbConnection connection = new($\u0022Provider={(handle.JetVersion == JetVersion.Jet3 ? \u0022Microsoft.Jet.OLEDB.4.0\u0022 : \u0022Microsoft.ACE.OLEDB.16.0\u0022)};Data Source={mdbPath}\u0022);",
+            "protectedSnippet": "M:System.Data.OleDb.OleDbConnection.#ctor(System.String)",
+            "label": "M:System.Data.OleDb.OleDbConnection.#ctor(System.String)",
+            "properties": {
+              "PackageId": "System.Data.OleDb",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 38,
+            "column": 12
+          }
+        }
+      ],
+      "features": []
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "NuGet package upgrade is recommended for selected target framework.\n\nStandard .NET packages are recommended to have versions matching version of .NET that project targets.\n\nSome other packages also are known to work better for selected target frameworks.",
+      "label": "NuGet package upgrade is recommended",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "API is binary incompatible for selected .NET version: affects existing binaries, often requiring recompilation, because the API has changed in a way that prevents older binaries from loading or executing.",
+      "label": "Binary incompatible for selected .NET version",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0004": {
+      "id": "NuGet.0004",
+      "isFeature": false,
+      "description": "NuGet package contains security vulnerabilities.\n\nPackage needs to be upgraded to a newer version that addresses known security vulnerabilities.",
+      "label": "NuGet package contains security vulnerability",
+      "severity": "Optional",
+      "effort": 1
+    },
+    "NuGet.0003": {
+      "id": "NuGet.0003",
+      "isFeature": false,
+      "description": "NuGet package functionality is included with framework reference.\n\nPackage needs to be removed.",
+      "label": "NuGet package functionality is included with framework reference",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262609",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0003": {
+      "id": "Api.0003",
+      "isFeature": false,
+      "description": "API has a behavioral change in selected .NET version: code and binaries may behave differently at runtime without needing recompilation, but the new behavior might be undesirable and require updates.",
+      "label": "Behavioral change in selected .NET version",
+      "severity": "Potential",
+      "effort": 1
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "API is source incompatible for selected .NET version: requires code changes to compile successfully when targeting a new version, such as removing obsolete APIs or changing method signatures.",
+      "label": "Source incompatible for selected .NET version",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}
